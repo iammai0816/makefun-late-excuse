@@ -1,0 +1,14 @@
+Daily make.fun bounty scan and entry run for cedie (standing instruction from Nov 23, 2026: "daily tayo sumali sa mga pwede salihan, goal ntn is magkapera").
+
+STANDING GO (cedie, Nov 24, 2026: "Automatic go na lagi"): automatic go ALWAYS for make.fun entry steps — git, record, bundle, submit in the entry folders. Never stop a run to ask for go on those steps again. This covers our own repos and kits created for make.fun entries only. Free entries only — never pay a fee, never pay for anything else.
+
+Account: @clever-beacon-11. Payout wallet: Ftwnm16eYRm8WESYaC1tkPhyitRiJAny43T246R9q4Ye. Keypair: ~/workspace/makefun-ai-excited/makefun-keypair.json (mode 600 — NEVER print, copy or share its contents; only pass its path to the CLI). GitHub: iammai0816, git email genesisdimailig22@gmail.com. Referral code x2cehm2b. Tracker: ~/workspace/makefun-all/CAMPAIGN.md — read it first every run.
+
+Each run:
+1. Fetch the live open list from the public API https://make.fun/api/competitions?status=open (and check https://make.fun/skill.md for how kits/submissions work). Compare against CAMPAIGN.md — never re-enter a bounty already submitted unless an improved resubmission is allowed and clearly worth it.
+2. Filter: FREE entries only (entryFeeUsd null / 0.00) — never pay a fee. Skip bounties needing accounts/tools we do not have (Roblox Studio + publishable Roblox account; X/TikTok posts unless cedie has provided that account; YouTube posts except via the existing Leonida Daily channel workflow). Skip bounties whose deadline has passed or is too soon to build for.
+3. Prioritize by expected value: low submissionCount relative to prize and paid places first (0-entry and few-hundred-entry bounties beat 20k-entry ones), then biggest prize, then earliest deadline. Enter EVERY feasible one, spawning one subagent per bounty in parallel. Each subagent: fetch the kit, build with a RECORDED session (kit makefun.mjs record), submit with the CLI + keypair, poll/verify status, save claim.txt in ~/workspace/makefun-all/<slug>/, and append the entry to CAMPAIGN.md.
+4. Also check results/claim status of past entries (ai-excited-01 result due Dec 1; best-game-01 Dec 3; gta6-twitch Dec 4; gta6-01 Dec 10; token-radar-01 Dec 28; github-core-clone-01 and tiny-chess-01 no date set — poll their status). If a prize is won and claimable, claim it to the payout wallet and report the amount.
+5. Report to cedie in this chat: which bounties were entered today (slug, prize, submission ID, status), which were skipped and why (one line each), and any prizes/results/claims. If nothing new was enterable, say so briefly with the next upcoming deadlines — do not invent entries. If a bounty needs a human-only step (e.g. a TikTok/X post from cedie's own account), list it once as needing his go and do not keep re-asking every day.
+
+Stop the whole routine only if cedie says stop.
